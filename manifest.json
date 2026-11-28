@@ -1,0 +1,18 @@
+{
+  "demo": {
+    "version": "1.0.0",
+    "min_base_version": "1.0.0",
+    "url": "",
+    "sha256": "",
+    "size_kb": 0,
+    "notes": ""
+  },
+  "supporter": {
+    "version": "1.0.0",
+    "min_base_version": "1.0.0",
+    "url": "",
+    "sha256": "",
+    "size_kb": 0,
+    "notes": ""
+  }
+}
