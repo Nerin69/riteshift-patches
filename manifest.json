@@ -1,18 +1,18 @@
 {
-    "demo":  {
-                 "version":  "1.0.1",
-                 "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.1/demo_patch_1.0.1.pck",
-                 "sha256":  "2c8fb1ca8cb91d91a7c0d70539b894305c1fedd40ebbb373b348226cc7e0f88f",
-                 "size_kb":  92,
-                 "notes":  "- Auto-updater live test (v1.0.1)\n- Fixed Tier 6 Guardian minion revive animation and targeting\n- Reworked Meltdown, Flashfire and Miasma neutral cards\n- End Turn animation rush tuned to 3x speed"
-             },
-    "supporter":  {
-                      "version":  "1.0.1",
-                      "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.1/supporter_patch_1.0.1.pck",
-                      "sha256":  "2c8fb1ca8cb91d91a7c0d70539b894305c1fedd40ebbb373b348226cc7e0f88f",
-                      "size_kb":  92,
-                      "notes":  "- Auto-updater live test (v1.0.1)\n- Fixed Tier 6 Guardian minion revive animation and targeting\n- Reworked Meltdown, Flashfire and Miasma neutral cards\n- End Turn animation rush tuned to 3x speed"
-                  }
+  "demo": {
+    "version": "1.0.0",
+    "min_base_version": "1.0.0",
+    "url": "",
+    "sha256": "",
+    "size_kb": 0,
+    "notes": ""
+  },
+  "supporter": {
+    "version": "1.0.0",
+    "min_base_version": "1.0.0",
+    "url": "",
+    "sha256": "",
+    "size_kb": 0,
+    "notes": ""
+  }
 }
