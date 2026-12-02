@@ -1,18 +1,18 @@
 {
-    "demo":  {
-                 "version":  "1.0.2",
-                 "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.2/demo_patch_1.0.2.pck",
-                 "sha256":  "ec4ca178af47b23a0b12175deeabb7dd38019e2329dae8c9514c389e2c690b65",
-                 "size_kb":  775,
-                 "notes":  "- Fixed Tier 8 Rescue Boss (Possessed Sylvara) Pixie Ward not vanishing on defeat (added arcane poof + fade-out VFX).\n- Fixed Pixie Ward respawning as a generic minion instead of reviving as the Pixie with summon VFX.\n- Includes all v1.0.1 fixes (Chronophage attack scale + Arena Season/timer UI removal)."
-             },
-    "supporter":  {
-                      "version":  "1.0.2",
-                      "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.2/supporter_patch_1.0.2.pck",
-                      "sha256":  "ec4ca178af47b23a0b12175deeabb7dd38019e2329dae8c9514c389e2c690b65",
-                      "size_kb":  775,
-                      "notes":  "- Fixed Tier 8 Rescue Boss (Possessed Sylvara) Pixie Ward not vanishing on defeat (added arcane poof + fade-out VFX).\n- Fixed Pixie Ward respawning as a generic minion instead of reviving as the Pixie with summon VFX.\n- Includes all v1.0.1 fixes (Chronophage attack scale + Arena Season/timer UI removal)."
-                  }
+    "demo": {
+        "version": "1.0.3",
+        "min_base_version": "1.0.0",
+        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.3/demo_patch_1.0.3.pck",
+        "sha256": "66b59ba58e653d11adce3abb595edd4bdf4781cd6cfd326e12148a7bf7f2a248",
+        "size_kb": 827,
+        "notes": "- Fixed a server-side Ranked Corruption validation bug where taking gold from Supply Cache or healing at the Shrine rejected the run.\n- Improved the Ranked Run Not Counted / Online Play Suspended dialog to be clearer and added a one-click COPY ID button for #ban-appeals on Discord."
+    },
+    "supporter": {
+        "version": "1.0.3",
+        "min_base_version": "1.0.0",
+        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.3/supporter_patch_1.0.3.pck",
+        "sha256": "66b59ba58e653d11adce3abb595edd4bdf4781cd6cfd326e12148a7bf7f2a248",
+        "size_kb": 827,
+        "notes": "- Fixed a server-side Ranked Corruption validation bug where taking gold from Supply Cache or healing at the Shrine rejected the run.\n- Improved the Ranked Run Not Counted / Online Play Suspended dialog to be clearer and added a one-click COPY ID button for #ban-appeals on Discord."
+    }
 }
