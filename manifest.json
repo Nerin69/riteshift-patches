@@ -1,18 +1,18 @@
 {
-  "demo": {
-    "version": "1.0.0",
-    "min_base_version": "1.0.0",
-    "url": "",
-    "sha256": "",
-    "size_kb": 0,
-    "notes": ""
-  },
-  "supporter": {
-    "version": "1.0.0",
-    "min_base_version": "1.0.0",
-    "url": "",
-    "sha256": "",
-    "size_kb": 0,
-    "notes": ""
-  }
+    "demo":  {
+                 "version":  "1.0.1",
+                 "min_base_version":  "1.0.0",
+                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.1/demo_patch_1.0.1.pck",
+                 "sha256":  "953c9c0118ab2a039f9f049671d69dbce96ae08bc4af257c421ee19f9adf92a0",
+                 "size_kb":  678,
+                 "notes":  "- Fixed Chronophage shrinking during its attack animation.\n- Removed the Arena Season badge and countdown timer from the Arena menu and Leaderboard."
+             },
+    "supporter":  {
+                      "version":  "1.0.1",
+                      "min_base_version":  "1.0.0",
+                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.1/supporter_patch_1.0.1.pck",
+                      "sha256":  "953c9c0118ab2a039f9f049671d69dbce96ae08bc4af257c421ee19f9adf92a0",
+                      "size_kb":  678,
+                      "notes":  "- Fixed Chronophage shrinking during its attack animation.\n- Removed the Arena Season badge and countdown timer from the Arena menu and Leaderboard."
+                  }
 }
