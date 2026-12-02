@@ -1,18 +1,18 @@
 {
     "demo":  {
-                 "version":  "1.0.1",
+                 "version":  "1.0.2",
                  "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.1/demo_patch_1.0.1.pck",
-                 "sha256":  "953c9c0118ab2a039f9f049671d69dbce96ae08bc4af257c421ee19f9adf92a0",
-                 "size_kb":  678,
-                 "notes":  "- Fixed Chronophage shrinking during its attack animation.\n- Removed the Arena Season badge and countdown timer from the Arena menu and Leaderboard."
+                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.2/demo_patch_1.0.2.pck",
+                 "sha256":  "ec4ca178af47b23a0b12175deeabb7dd38019e2329dae8c9514c389e2c690b65",
+                 "size_kb":  775,
+                 "notes":  "- Fixed Tier 8 Rescue Boss (Possessed Sylvara) Pixie Ward not vanishing on defeat (added arcane poof + fade-out VFX).\n- Fixed Pixie Ward respawning as a generic minion instead of reviving as the Pixie with summon VFX.\n- Includes all v1.0.1 fixes (Chronophage attack scale + Arena Season/timer UI removal)."
              },
     "supporter":  {
-                      "version":  "1.0.1",
+                      "version":  "1.0.2",
                       "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.1/supporter_patch_1.0.1.pck",
-                      "sha256":  "953c9c0118ab2a039f9f049671d69dbce96ae08bc4af257c421ee19f9adf92a0",
-                      "size_kb":  678,
-                      "notes":  "- Fixed Chronophage shrinking during its attack animation.\n- Removed the Arena Season badge and countdown timer from the Arena menu and Leaderboard."
+                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.2/supporter_patch_1.0.2.pck",
+                      "sha256":  "ec4ca178af47b23a0b12175deeabb7dd38019e2329dae8c9514c389e2c690b65",
+                      "size_kb":  775,
+                      "notes":  "- Fixed Tier 8 Rescue Boss (Possessed Sylvara) Pixie Ward not vanishing on defeat (added arcane poof + fade-out VFX).\n- Fixed Pixie Ward respawning as a generic minion instead of reviving as the Pixie with summon VFX.\n- Includes all v1.0.1 fixes (Chronophage attack scale + Arena Season/timer UI removal)."
                   }
 }
