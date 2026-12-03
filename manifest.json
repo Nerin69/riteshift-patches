@@ -1,18 +1,18 @@
 {
-    "supporter":  {
-                      "sha256":  "35614bfa4064cab39dc121bcb659a254dd3a5aca65fac79e9e2de25ca3143daf",
-                      "version":  "1.0.10",
-                      "size_kb":  17846,
-                      "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.10/supporter_patch_1.0.10.pck",
-                      "notes":  "- Burn Rework: Each stack of Burn now melts the target\u0027s DEF by 5% (up to 75% at 15 stacks), boosting all direct attacks and fire damage against armored enemies and Arena teams.\\n- Tooltips: Updated Burn descriptions and removed the outdated Catalyst line from the Poison tooltip across all 8 languages."
-                  },
-    "demo":  {
-                 "sha256":  "35614bfa4064cab39dc121bcb659a254dd3a5aca65fac79e9e2de25ca3143daf",
-                 "version":  "1.0.10",
-                 "size_kb":  17846,
-                 "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.10/demo_patch_1.0.10.pck",
-                 "notes":  "- Burn Rework: Each stack of Burn now melts the target\u0027s DEF by 5% (up to 75% at 15 stacks), boosting all direct attacks and fire damage against armored enemies and Arena teams.\\n- Tooltips: Updated Burn descriptions and removed the outdated Catalyst line from the Poison tooltip across all 8 languages."
-             }
+  "demo": {
+    "version": "1.0.11",
+    "min_base_version": "1.0.0",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.11/demo_patch_1.0.11.pck",
+    "sha256": "3c1c288bcc0c9b7f2296b6f7d482f56662ffa595cc149cceb79e79d4bbe9ad70",
+    "size_kb": 18573.0,
+    "notes": "- Scorch reworked: costs 0 AP, applies Ember Mark to one enemy and draws 1 card. It no longer deals direct damage.\n- Ember Mark: other allies' direct attack-card hits apply 1 Burn until the end of the caster's turn. Brynn's own attacks do not trigger it.\n- Marked enemies now have a distinct rune icon and a persistent visual effect.\n- Updated card text and keyword tooltips in all 8 languages."
+  },
+  "supporter": {
+    "version": "1.0.11",
+    "min_base_version": "1.0.0",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.11/supporter_patch_1.0.11.pck",
+    "sha256": "3c1c288bcc0c9b7f2296b6f7d482f56662ffa595cc149cceb79e79d4bbe9ad70",
+    "size_kb": 18573.0,
+    "notes": "- Scorch reworked: costs 0 AP, applies Ember Mark to one enemy and draws 1 card. It no longer deals direct damage.\n- Ember Mark: other allies' direct attack-card hits apply 1 Burn until the end of the caster's turn. Brynn's own attacks do not trigger it.\n- Marked enemies now have a distinct rune icon and a persistent visual effect.\n- Updated card text and keyword tooltips in all 8 languages."
+  }
 }
