@@ -1,18 +1,18 @@
 {
     "demo": {
-        "version": "1.0.3",
+        "version": "1.0.4",
         "min_base_version": "1.0.0",
-        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.3/demo_patch_1.0.3.pck",
-        "sha256": "66b59ba58e653d11adce3abb595edd4bdf4781cd6cfd326e12148a7bf7f2a248",
-        "size_kb": 827,
-        "notes": "- Fixed a server-side Ranked Corruption validation bug where taking gold from Supply Cache or healing at the Shrine rejected the run.\n- Improved the Ranked Run Not Counted / Online Play Suspended dialog to be clearer and added a one-click COPY ID button for #ban-appeals on Discord."
+        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.4/demo_patch_1.0.4.pck",
+        "sha256": "a97b6e8cfde050dcb37d45af0e8f702d7b2ff9b89756c43c0c35cf8c73468552",
+        "size_kb": 17353,
+        "notes": "- Added full 8-language localization: English, Português (BR), Español, Français, Deutsch, Русский, 简体中文, and 日本語, with an in-game language switcher in the Main Menu.\n- Preserved the original pixel art font across Latin languages while adding full Cyrillic and CJK font support.\n- Fixed Main Menu button/banner overflow and Shop item title wrapping across longer translations.\n- Fixed Leaderboard podium rank (#1) and crown alignment.\n- Fixed multi-tag card tooltips overflowing off-screen in the Squad/Hero inspect modal (now arranged in 2 columns)."
     },
     "supporter": {
-        "version": "1.0.3",
+        "version": "1.0.4",
         "min_base_version": "1.0.0",
-        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.3/supporter_patch_1.0.3.pck",
-        "sha256": "66b59ba58e653d11adce3abb595edd4bdf4781cd6cfd326e12148a7bf7f2a248",
-        "size_kb": 827,
-        "notes": "- Fixed a server-side Ranked Corruption validation bug where taking gold from Supply Cache or healing at the Shrine rejected the run.\n- Improved the Ranked Run Not Counted / Online Play Suspended dialog to be clearer and added a one-click COPY ID button for #ban-appeals on Discord."
+        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.4/supporter_patch_1.0.4.pck",
+        "sha256": "a97b6e8cfde050dcb37d45af0e8f702d7b2ff9b89756c43c0c35cf8c73468552",
+        "size_kb": 17353,
+        "notes": "- Added full 8-language localization: English, Português (BR), Español, Français, Deutsch, Русский, 简体中文, and 日本語, with an in-game language switcher in the Main Menu.\n- Preserved the original pixel art font across Latin languages while adding full Cyrillic and CJK font support.\n- Fixed Main Menu button/banner overflow and Shop item title wrapping across longer translations.\n- Fixed Leaderboard podium rank (#1) and crown alignment.\n- Fixed multi-tag card tooltips overflowing off-screen in the Squad/Hero inspect modal (now arranged in 2 columns)."
     }
 }
