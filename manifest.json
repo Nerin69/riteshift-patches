@@ -1,18 +1,18 @@
 {
     "supporter":  {
-                      "sha256":  "cfe9202ea8e48e75495db42aec07492cca7b0f5a7bf0e00eee7945f55d6ba630",
-                      "version":  "1.0.7",
-                      "size_kb":  17466,
+                      "sha256":  "35614bfa4064cab39dc121bcb659a254dd3a5aca65fac79e9e2de25ca3143daf",
+                      "version":  "1.0.10",
+                      "size_kb":  17846,
                       "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.7/supporter_patch_1.0.7.pck",
+                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.10/supporter_patch_1.0.10.pck",
                       "notes":  "- Burn Rework: Each stack of Burn now melts the target\u0027s DEF by 5% (up to 75% at 15 stacks), boosting all direct attacks and fire damage against armored enemies and Arena teams.\\n- Tooltips: Updated Burn descriptions and removed the outdated Catalyst line from the Poison tooltip across all 8 languages."
                   },
     "demo":  {
-                 "sha256":  "cfe9202ea8e48e75495db42aec07492cca7b0f5a7bf0e00eee7945f55d6ba630",
-                 "version":  "1.0.7",
-                 "size_kb":  17466,
+                 "sha256":  "35614bfa4064cab39dc121bcb659a254dd3a5aca65fac79e9e2de25ca3143daf",
+                 "version":  "1.0.10",
+                 "size_kb":  17846,
                  "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.7/demo_patch_1.0.7.pck",
+                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.10/demo_patch_1.0.10.pck",
                  "notes":  "- Burn Rework: Each stack of Burn now melts the target\u0027s DEF by 5% (up to 75% at 15 stacks), boosting all direct attacks and fire damage against armored enemies and Arena teams.\\n- Tooltips: Updated Burn descriptions and removed the outdated Catalyst line from the Poison tooltip across all 8 languages."
              }
 }
