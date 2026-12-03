@@ -1,18 +1,18 @@
 {
-    "demo": {
-        "version": "1.0.5",
-        "min_base_version": "1.0.0",
-        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.5/demo_patch_1.0.5.pck",
-        "sha256": "d392b7195f311023a1d9b9ffd0f4c86ea72f5e2278195d12b44a398de186f2bf",
-        "size_kb": 17465,
-        "notes": "- Fixed enemy status icons showing as blank Burn (0) badges with a gray pill background in patched builds.\n- Fixed card keyword tooltips showing <null> after switching languages in patched builds."
-    },
-    "supporter": {
-        "version": "1.0.5",
-        "min_base_version": "1.0.0",
-        "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.5/supporter_patch_1.0.5.pck",
-        "sha256": "d392b7195f311023a1d9b9ffd0f4c86ea72f5e2278195d12b44a398de186f2bf",
-        "size_kb": 17465,
-        "notes": "- Fixed enemy status icons showing as blank Burn (0) badges with a gray pill background in patched builds.\n- Fixed card keyword tooltips showing <null> after switching languages in patched builds."
-    }
+    "supporter":  {
+                      "sha256":  "a59955eab1322f1a6494675178d6b37931a58e907343b5f6d503e9860d02a57c",
+                      "version":  "1.0.6",
+                      "size_kb":  17465,
+                      "min_base_version":  "1.0.0",
+                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.6/supporter_patch_1.0.6.pck",
+                      "notes":  "- Fixed remaining \u003cnull\u003e keyword tooltips when hovering cards in hand during combat, inline card keyword tooltips, and Arena status tooltips in patched builds."
+                  },
+    "demo":  {
+                 "sha256":  "a59955eab1322f1a6494675178d6b37931a58e907343b5f6d503e9860d02a57c",
+                 "version":  "1.0.6",
+                 "size_kb":  17465,
+                 "min_base_version":  "1.0.0",
+                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.6/demo_patch_1.0.6.pck",
+                 "notes":  "- Fixed remaining \u003cnull\u003e keyword tooltips when hovering cards in hand during combat, inline card keyword tooltips, and Arena status tooltips in patched builds."
+             }
 }
