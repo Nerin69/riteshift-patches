@@ -1,18 +1,18 @@
 {
-    "supporter":  {
-                      "sha256":  "a59955eab1322f1a6494675178d6b37931a58e907343b5f6d503e9860d02a57c",
-                      "version":  "1.0.6",
-                      "size_kb":  17465,
-                      "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.6/supporter_patch_1.0.6.pck",
-                      "notes":  "- Fixed remaining \u003cnull\u003e keyword tooltips when hovering cards in hand during combat, inline card keyword tooltips, and Arena status tooltips in patched builds."
-                  },
-    "demo":  {
-                 "sha256":  "a59955eab1322f1a6494675178d6b37931a58e907343b5f6d503e9860d02a57c",
-                 "version":  "1.0.6",
-                 "size_kb":  17465,
-                 "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.6/demo_patch_1.0.6.pck",
-                 "notes":  "- Fixed remaining \u003cnull\u003e keyword tooltips when hovering cards in hand during combat, inline card keyword tooltips, and Arena status tooltips in patched builds."
-             }
+  "demo": {
+    "version": "1.0.7",
+    "min_base_version": "1.0.0",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.7/demo_patch_1.0.7.pck",
+    "sha256": "0865abc48f43b0cd4d7a025e3df4b3fd050fd9268ff9642f81c1fc6a38339115",
+    "size_kb": 17465.0,
+    "notes": "- Fixed cards briefly flashing in the center of the screen when picked up. Cards now appear directly at the cursor, while aiming and card inspection keep their existing behavior."
+  },
+  "supporter": {
+    "version": "1.0.7",
+    "min_base_version": "1.0.0",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.7/supporter_patch_1.0.7.pck",
+    "sha256": "0865abc48f43b0cd4d7a025e3df4b3fd050fd9268ff9642f81c1fc6a38339115",
+    "size_kb": 17465.0,
+    "notes": "- Fixed cards briefly flashing in the center of the screen when picked up. Cards now appear directly at the cursor, while aiming and card inspection keep their existing behavior."
+  }
 }
