@@ -1,18 +1,18 @@
 {
   "demo": {
-    "version": "1.0.7",
+    "version": "1.0.8",
     "min_base_version": "1.0.0",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.7/demo_patch_1.0.7.pck",
-    "sha256": "0865abc48f43b0cd4d7a025e3df4b3fd050fd9268ff9642f81c1fc6a38339115",
-    "size_kb": 17465.0,
-    "notes": "- Fixed cards briefly flashing in the center of the screen when picked up. Cards now appear directly at the cursor, while aiming and card inspection keep their existing behavior."
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.8/demo_patch_1.0.8.pck",
+    "sha256": "57e648ccde859b7117b843fa345199474ca9cef0ed0578c83e28d0379042ba8b",
+    "size_kb": 17845,
+    "notes": "- Leeching Edge now restores 10% of maximum team HP per kill instead of 45 HP.\n- Fixed leaderboard profiles opening behind the leaderboard and duplicate profile windows from repeated clicks.\n- Updated Scorn's artwork. Card effects are unchanged."
   },
   "supporter": {
-    "version": "1.0.7",
+    "version": "1.0.8",
     "min_base_version": "1.0.0",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.7/supporter_patch_1.0.7.pck",
-    "sha256": "0865abc48f43b0cd4d7a025e3df4b3fd050fd9268ff9642f81c1fc6a38339115",
-    "size_kb": 17465.0,
-    "notes": "- Fixed cards briefly flashing in the center of the screen when picked up. Cards now appear directly at the cursor, while aiming and card inspection keep their existing behavior."
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.8/supporter_patch_1.0.8.pck",
+    "sha256": "57e648ccde859b7117b843fa345199474ca9cef0ed0578c83e28d0379042ba8b",
+    "size_kb": 17845,
+    "notes": "- Leeching Edge now restores 10% of maximum team HP per kill instead of 45 HP.\n- Fixed leaderboard profiles opening behind the leaderboard and duplicate profile windows from repeated clicks.\n- Updated Scorn's artwork. Card effects are unchanged."
   }
 }
