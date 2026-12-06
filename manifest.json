@@ -1,18 +1,18 @@
 {
-  "demo": {
-    "version": "1.0.11",
-    "min_base_version": "1.0.0",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.11/demo_patch_1.0.11.pck",
-    "sha256": "3c1c288bcc0c9b7f2296b6f7d482f56662ffa595cc149cceb79e79d4bbe9ad70",
-    "size_kb": 18573.0,
-    "notes": "- Scorch reworked: costs 0 AP, applies Ember Mark to one enemy and draws 1 card. It no longer deals direct damage.\n- Ember Mark: other allies' direct attack-card hits apply 1 Burn until the end of the caster's turn. Brynn's own attacks do not trigger it.\n- Marked enemies now have a distinct rune icon and a persistent visual effect.\n- Updated card text and keyword tooltips in all 8 languages."
-  },
-  "supporter": {
-    "version": "1.0.11",
-    "min_base_version": "1.0.0",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.11/supporter_patch_1.0.11.pck",
-    "sha256": "3c1c288bcc0c9b7f2296b6f7d482f56662ffa595cc149cceb79e79d4bbe9ad70",
-    "size_kb": 18573.0,
-    "notes": "- Scorch reworked: costs 0 AP, applies Ember Mark to one enemy and draws 1 card. It no longer deals direct damage.\n- Ember Mark: other allies' direct attack-card hits apply 1 Burn until the end of the caster's turn. Brynn's own attacks do not trigger it.\n- Marked enemies now have a distinct rune icon and a persistent visual effect.\n- Updated card text and keyword tooltips in all 8 languages."
-  }
+    "supporter":  {
+                      "sha256":  "33c93a0e5d4fd91be566aceec5efba08245634315cbca08d2a32f8e27ac99224",
+                      "version":  "1.0.12",
+                      "size_kb":  18584,
+                      "min_base_version":  "1.0.0",
+                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.12/supporter_patch_1.0.12.pck",
+                      "notes":  "- Mirella (Healer2) Rework: Scorn now has Lifesteal instead of applying Weak/Vulnerable for consistent sustain; Absolution now consumes all Penance for 80% DEF heal per stack plus +1 AP and Draw 1 per 2 Penance consumed.\\n- Rotating Guard: Now disables automatically when only 1 Sentinel remains alive.\\n- Corruption Mode: Prevented back-to-back Hard (DANGER) battles and capped Hard rooms to at most 2 per stage (excluding the stage boss).\\n- Visual \u0026 Tooltip Polish: Tinted the Ember Mark status icon crimson on enemies, vertically centered stat icons inside reward card parentheses, and updated Evoke/Pixie tooltips to reference caster\u0027s ATK across all 8 languages."
+                  },
+    "demo":  {
+                 "sha256":  "33c93a0e5d4fd91be566aceec5efba08245634315cbca08d2a32f8e27ac99224",
+                 "version":  "1.0.12",
+                 "size_kb":  18584,
+                 "min_base_version":  "1.0.0",
+                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.12/demo_patch_1.0.12.pck",
+                 "notes":  "- Mirella (Healer2) Rework: Scorn now has Lifesteal instead of applying Weak/Vulnerable for consistent sustain; Absolution now consumes all Penance for 80% DEF heal per stack plus +1 AP and Draw 1 per 2 Penance consumed.\\n- Rotating Guard: Now disables automatically when only 1 Sentinel remains alive.\\n- Corruption Mode: Prevented back-to-back Hard (DANGER) battles and capped Hard rooms to at most 2 per stage (excluding the stage boss).\\n- Visual \u0026 Tooltip Polish: Tinted the Ember Mark status icon crimson on enemies, vertically centered stat icons inside reward card parentheses, and updated Evoke/Pixie tooltips to reference caster\u0027s ATK across all 8 languages."
+             }
 }
