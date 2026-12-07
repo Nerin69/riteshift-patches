@@ -1,18 +1,21 @@
 {
-    "supporter":  {
-                      "sha256":  "d530d03bb4feb4e08544358c9bed2d9acb15b1e9c25628016955ade3d865a197",
-                      "version":  "1.0.13",
-                      "size_kb":  34225,
-                      "min_base_version":  "1.0.0",
-                      "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.13/supporter_patch_1.0.13.pck",
-                      "notes":  "- Soul Collector Animation Overhaul: Added newly authored idle, attack, hit, and hit-recovery animations with updated combat positioning and frame timing."
-                  },
-    "demo":  {
-                 "sha256":  "d530d03bb4feb4e08544358c9bed2d9acb15b1e9c25628016955ade3d865a197",
-                 "version":  "1.0.13",
-                 "size_kb":  34225,
-                 "min_base_version":  "1.0.0",
-                 "url":  "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.13/demo_patch_1.0.13.pck",
-                 "notes":  "- Soul Collector Animation Overhaul: Added newly authored idle, attack, hit, and hit-recovery animations with updated combat positioning and frame timing."
-             }
+  "supporter": {
+    "sha256": "cff43db30a663d243db8fbdaf25a4c0f5fe29546d504dc37f5411b9f9beebf3a",
+    "version": "1.0.14",
+    "size_kb": 34225,
+    "min_base_version": "1.0.0",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.14/supporter_patch_1.0.14.pck",
+    "notes": "Audio asset optimization (reduced soundtrack footprint) and minor boss animation stability fixes.",
+    "size": 62527804
+  },
+  "demo": {
+    "sha256": "cff43db30a663d243db8fbdaf25a4c0f5fe29546d504dc37f5411b9f9beebf3a",
+    "version": "1.0.14",
+    "size_kb": 34225,
+    "min_base_version": "1.0.0",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.14/demo_patch_1.0.14.pck",
+    "notes": "Audio asset optimization (reduced soundtrack footprint) and minor boss animation stability fixes.",
+    "size": 62527804
+  },
+  "latest_version": "1.0.14"
 }
