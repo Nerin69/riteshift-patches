@@ -1,21 +1,21 @@
 {
   "supporter": {
-    "sha256": "cff43db30a663d243db8fbdaf25a4c0f5fe29546d504dc37f5411b9f9beebf3a",
-    "version": "1.0.14",
-    "size_kb": 34225,
-    "min_base_version": "1.0.0",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.14/supporter_patch_1.0.14.pck",
-    "notes": "Minor boss animation stability and performance fixes.",
-    "size": 62527804
+    "sha256": "767958cd32d2464c5793c5072f4b211abc0be7cd89afe398890b3f4477051dee",
+    "version": "1.0.15",
+    "size_kb": 50,
+    "min_base_version": "1.0.14",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.15/supporter_patch_1.0.15.pck",
+    "notes": "Fixed online Ranked & Arena build verification for players on the v1.0.14 installer.",
+    "size": 51000
   },
   "demo": {
-    "sha256": "cff43db30a663d243db8fbdaf25a4c0f5fe29546d504dc37f5411b9f9beebf3a",
-    "version": "1.0.14",
-    "size_kb": 34225,
-    "min_base_version": "1.0.0",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.14/demo_patch_1.0.14.pck",
-    "notes": "Minor boss animation stability and performance fixes.",
-    "size": 62527804
+    "sha256": "767958cd32d2464c5793c5072f4b211abc0be7cd89afe398890b3f4477051dee",
+    "version": "1.0.15",
+    "size_kb": 50,
+    "min_base_version": "1.0.14",
+    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.15/demo_patch_1.0.15.pck",
+    "notes": "Fixed online Ranked & Arena build verification for players on the v1.0.14 installer.",
+    "size": 51000
   },
-  "latest_version": "1.0.14"
+  "latest_version": "1.0.15"
 }
