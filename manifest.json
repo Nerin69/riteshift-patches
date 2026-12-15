@@ -1,21 +1,13 @@
 {
   "supporter": {
-    "sha256": "767958cd32d2464c5793c5072f4b211abc0be7cd89afe398890b3f4477051dee",
-    "version": "1.0.15",
-    "size_kb": 50,
-    "min_base_version": "1.0.14",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.15/supporter_patch_1.0.15.pck",
-    "notes": "Fixed online Ranked & Arena build verification for players on the v1.0.14 installer.",
-    "size": 51000
+    "version": "1.1.0",
+    "min_base_version": "1.1.0",
+    "requires_full_download": true,
+    "url": "https://nerindev.itch.io/riteshift",
+    "base_sha256": "b487accf8c4849f512e4e6ebc0b4d429a297d2b826b9b554183317ffe85fe76c",
+    "size": 2398714123,
+    "size_kb": 2342495,
+    "notes": "Darkness is here! Recruit allies from other players and complete Kagura's quest to unlock her. All five modes are available from the start. Rescue is recommended for new players. This update also adds cosmetic titles, profile layout fixes, mode navigation arrows and player name filters. Version 1.1.0 requires the full Windows download from itch.io."
   },
-  "demo": {
-    "sha256": "767958cd32d2464c5793c5072f4b211abc0be7cd89afe398890b3f4477051dee",
-    "version": "1.0.15",
-    "size_kb": 50,
-    "min_base_version": "1.0.14",
-    "url": "https://github.com/Nerin69/riteshift-patches/releases/download/v1.0.15/demo_patch_1.0.15.pck",
-    "notes": "Fixed online Ranked & Arena build verification for players on the v1.0.14 installer.",
-    "size": 51000
-  },
-  "latest_version": "1.0.15"
+  "latest_version": "1.1.0"
 }
